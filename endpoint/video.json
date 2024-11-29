@@ -1,0 +1,50 @@
+  [
+    {
+        "time": "01:37",
+        "src": "./src/images/JoBidenmain.png",
+        "alt": "Joe Motion Jo Biden",
+        "kicker": "Joe Motion",
+        "theme": "blue",
+        "text": "Joe Biden, 81, appear to FREEZE again - before Barack Obama comes to his rescue after truncates after"
+    },
+    {
+        "time": "01:15",
+        "src": "/src/images/DWS1.jpg",
+        "alt": "Strictly",
+        "kicker": "waltzing off",
+        "theme": "purple",
+        "text": "Strictly fans point out star's 'big mistake' saying it's 'cost him a place in the final'"
+    },
+    {
+        "time": "01:08",
+        "src": "./src/images/Trump.jpg",
+        "alt": "Donald Trump",
+        "kicker": "KEIR EYED DANGER",
+        "theme": "green",
+        "text": "Keir Starmer will have hell to pay if UK helps arrest Netanyahu on ICC war crimes warrant, warns top Trump ally"
+    },
+    {
+        "time": "01:21",
+        "src": "./src/images/DWS1.jpg",
+        "alt": "Strictly",
+        "kicker": "song & dance",
+        "theme": "red",
+        "text": "Strictly fans claim couple have an 'unfair advantage' for Saturday's performance amid fix claims"
+    },
+    {
+        "time": "00:58",
+        "src": "./src/images/Lamborghini.jpg",
+        "alt": "Lamborghini",
+        "kicker": "STAR CAR",
+        "theme": "orange",
+        "text": "'One-off' Lamborghini with unique paint job & scissor doors was guest of honour at special event…then sold for £1million"
+    },
+    {
+        "time": "01:12",
+        "src": "./src/images/DWS.jpg",
+        "alt": "Strictly",
+        "kicker": "NOT TO TROT ",
+        "theme": "pink",
+        "text": "Furious Strictly fans insist judges plotted to get couple axed and say they gave celeb 'a really hard time'"
+    }
+]

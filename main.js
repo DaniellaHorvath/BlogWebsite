@@ -1,9 +1,7 @@
 const slider = document.getElementById("slider-items");
-console.log(slider);
-console.log(slider.innerHTML);
 
-function containerItems(time, src, alt, kicker, text) {
-    const container = `<div class="carousel-items" id="slider-items">
+function containerItems(time, src, alt, kicker, text, color) {
+    const container = `<div class="carousel-items theme-${color}" id="slider-items">
                         <div class="carousel-img-container">
                         <span class="video-length">${time}</span>
                         <span class="auto-play"><em>
@@ -18,22 +16,22 @@ function containerItems(time, src, alt, kicker, text) {
     return container;
 }
 
-const items = [
-    {
-        time: "01:37",
-        src: "./src/images/JoBidenmain.png",
-        alt: "Joe Motion Jo Biden",
-        kicker: "Joe Motion",
-        text: "Joe Biden, 81, appear to FREEZE again - before Barack Obama comes to his rescue after truncates after"
-    },
-];
-console.log(items);
 
-for (let i = 0; i < 7; i++) {
-    slider.innerHTML += containerItems(
-        items[0].time, 
-        items[0].src, 
-        items[0].alt, 
-        items[0].kicker, 
-        items[0].text);
-}
+fetch("http://127.0.0.1:5500/endpoint/video.json")
+    .then(response => response.json())
+    .then(data => {
+        for (let i = 0; i < 7; i++) {
+            const color = `color-${i}`;
+            slider.innerHTML += containerItems(
+                data[i].time, 
+                data[i].src, 
+                data[i].alt, 
+                data[i].kicker,
+                data[i].text,
+                data[i].theme
+            );
+                
+        }
+    })
+    
+

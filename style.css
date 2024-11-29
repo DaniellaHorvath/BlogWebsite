@@ -53,10 +53,10 @@ body, html {
     text-shadow: 0rem 0.64rem 0.7rem rgba(0,0,0,0.63);
 }
 
-.head-article span{
+/* .head-article span{
     text-transform: uppercase;
     color: rgb(83, 163, 255);
-}
+} */
 
 
 /* Player Container */
@@ -175,19 +175,73 @@ div {
     font-weight: bold;
 }
 
-.kicker-opt1 {
+
+/* Kicker for the head/sub-article */
+
+.theme-blue .head-kicker,
+.theme-blue .kicker-opt1 {
     text-transform: uppercase;
     color: rgb(83, 163, 255);
 }
 
-.kicker-opt2 {
+.theme-blue .kicker-opt1 {
+    text-transform: uppercase;
+    color: rgb(83, 163, 255);
+}
+
+.theme-purple .head-kicker,
+.theme-purple .kicker-opt1 {
     text-transform: uppercase;
     color: rgb(134, 48, 196);
 }
 
-.kicker-opt3 {
+.theme-purple .kicker-opt1 {
+    text-transform: uppercase;
+    color: rgb(134, 48, 196);
+}
+
+.theme-green .head-kicker,
+.theme-green .kicker-opt1 {
     text-transform: uppercase;
     color: rgb(26, 147, 32);
+}
+
+.theme-green .kicker-opt1 {
+    text-transform: uppercase;
+    color: rgb(26, 147, 32);
+}
+
+.theme-red .head-kicker,
+.theme-red .kicker-opt1 {
+    text-transform: uppercase;
+    color: rgb(255, 0, 0);
+}
+
+.theme-red .kicker-opt1 {
+    text-transform: uppercase;
+    color: rgb(255, 0, 0);
+}
+
+.theme-orange .head-kicker,
+.theme-orange .kicker-opt1 {
+    text-transform: uppercase;
+    color: rgb(242, 107, 4);
+}
+
+.theme-orange .kicker-opt1 {
+    text-transform: uppercase;
+    color: rgb(242, 107, 4);
+}
+
+.theme-pink .head-kicker,
+.theme-pink .kicker-opt1 {
+    text-transform: uppercase;
+    color: rgb(255, 0, 225);
+}
+
+.theme-pink .kicker-opt1 {
+    text-transform: uppercase;
+    color: rgb(255, 0, 225);
 }
 
 
