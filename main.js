@@ -16,11 +16,9 @@ function containerItems(time, src, alt, kicker, text, color) {
     return container;
 }
 
-
 async function fetchData() {
     try{
         const response = await fetch("http://127.0.0.1:5500/endpoint/video.json");
-        console.log(response);
 
         if(!response.ok){
             throw new Error(`HTTP error! Status: ${response.status}. Could not fetch data!`);
@@ -40,7 +38,7 @@ async function fetchData() {
         }
     }
     catch(error){
-        console.error(error);
+        console.log(`Error: ${error}`);
     }
 }
 fetchData();
