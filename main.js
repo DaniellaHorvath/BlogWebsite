@@ -17,10 +17,16 @@ function containerItems(time, src, alt, kicker, text, color) {
 }
 
 
-fetch("http://127.0.0.1:5500/endpoint/video.json")
-    .then(response => response.json())
-    .then(data => {
-        for (let i = 0; i < 7; i++) {
+async function fetchData() {
+    try{
+        const response = await fetch("http://127.0.0.1:5500/endpoint/video.json");
+        console.log(response);
+
+        if(!response.ok){
+            throw new Error(`HTTP error! Status: ${response.status}. Could not fetch data!`);
+        }
+        const data = await response.json();
+        for (let i = 0; i < data.length; i++) {
             const color = `color-${i}`;
             slider.innerHTML += containerItems(
                 data[i].time, 
@@ -32,6 +38,13 @@ fetch("http://127.0.0.1:5500/endpoint/video.json")
             );
                 
         }
-    })
+    }
+    catch(error){
+        console.error(error);
+    }
+}
+fetchData();
+    
+module.exports = { containerItems, fetchData };
     
 
