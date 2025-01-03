@@ -25,8 +25,8 @@ body, html {
 .head-container {
     display: flex;
     flex-direction: column;
-    padding: 0.71rem;
-    border: 0.14rem solid #2b2b2b;
+    padding: 0.71rem 0.71rem 0 0.71rem;
+    /* border: 0.14rem solid #2b2b2b; */
 }
 
 .head-title-container {
