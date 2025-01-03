@@ -1,6 +1,6 @@
 const { containerItems, fetchData } = require('./main.js');
 
-describe('containerItems', () => {
+describ('containerItems', () => {
     it('should be a function', () => {
         expect(containerItems).toBeInstanceOf(Function);
     })
@@ -15,20 +15,20 @@ describe('containerItems', () => {
         const result = containerItems(time, src, alt, kicker, text, color);
 
         expect(result).toEqual(`<div
-                            class=\"carousel-items theme-color-1\"
-                            onclick=\"activeItem(this)\"
-                            id=\"slider-items\">
-                        <div class=\"carousel-img-container\">
-                            <span class=\"video-length\">2:30</span>
-                            <span class=\"auto-play\">
+                            class="carousel-items theme-${color}"
+                            onclick="activeItem(this)"
+                            id="slider-items">
+                        <div class="carousel-img-container">
+                            <span class="video-length">${time}</span>
+                            <span class="auto-play">
                                 <em>&#9658; Now Playing</em>
                             </span>
-                            <img class=\"carousel-img\" src=\"images/video1.jpg\" alt=\"video1\">
+                            <img class="carousel-img" src="${src}" alt="${alt}">
                         </div>
                         <div>
-                            <p class=\"sub-article\">
-                            <span class=\"kicker-opt1\">Kicker</span>
-                            This is a test</p>
+                            <p class="sub-article">
+                            <span class="kicker-opt1">${kicker}</span>
+                            ${text}</p>
                         </div>
                     </div>`);
     });
@@ -45,7 +45,7 @@ describe('containerItems', () => {
     })
 })
 
-/*
+
 describe('fetchData', () => {
     it('should be a function', async () => {
         expect(fetchData).toBeInstanceOf(Function);
@@ -64,4 +64,3 @@ describe('fetchData', () => {
     it('should return an array of objects', async () => {});
 });
 
-*/

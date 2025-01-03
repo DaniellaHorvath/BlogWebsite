@@ -3,23 +3,53 @@ const slider = document.getElementById("slider-items");
 function activeItem(el) {
     // Make the clicked item active
     // Ensure there is only one active item at a time
+    console.log(el);
+    document.querySelectorAll('.active').forEach(item => item.classList.remove('active'));
+    el.querySelector('.auto-play').classList.add("active");
+    console.log(el)
+    // Ensure there is only one active image at a time
+    // document.querySelectorAll('.active').forEach(item => item.classList.remove('active'));
+    // el.querySelector('.carousel-img').classList.add('active');
 
     // Update the main kicker
     // Update the main text
     // Update the main image
 
-    console.log(el);
-    document.querySelectorAll('.active')
-        .forEach(item => item.classList.remove('active'));
+    // Selected the main elements
+    const mainText = document.querySelector('.head-article');
+    const mainKicker = document.querySelector('.head-kicker');
+    const mainImage = document.querySelector('.player-img');
+    const mainAlt = document.querySelector('.player-img');
+    
+    
+    // Select color of the theme
+    const color = Array.from(el.classList).find(item => item.includes('theme-')).split('-')[1];
+    const mainTheme = document.querySelector('.carousel-items');
+    mainTheme.classList.remove('theme-blue');
+    mainTheme.classList.add(`theme-${color}`);
 
-    el.querySelector('.auto-play').classList.add("active");
+    // Selected the clicked elements
+    const newSrc = el.querySelector('.carousel-img').src;
+    const newAlt = el.querySelector('.carousel-img').alt;
+    const newKicker = el.querySelector('.kicker-opt1').textContent;
+    const newText = el.querySelector('.sub-article').textContent;
+
+    // Update the main elements    
+    mainText.textContent = newText;
+    mainKicker.textContent = newKicker;
+    mainImage.src = newSrc;
+    mainAlt.alt = newAlt
+
+
 }
+
 
 function containerItems(time, src, alt, kicker, text, color) {
   const container = `<div
                             class="carousel-items theme-${color}"
                             onclick="activeItem(this)"
                             id="slider-items">
+                           
                         <div class="carousel-img-container">
                             <span class="video-length">${time}</span>
                             <span class="auto-play">
@@ -31,10 +61,12 @@ function containerItems(time, src, alt, kicker, text, color) {
                             <p class="sub-article">
                             <span class="kicker-opt1">${kicker}</span>
                             ${text}</p>
-                        </div>
-                    </div>`;
+                        </div>     
+                    </div>
+        </div>`;
   return container;
 }
+
 
 async function fetchData() {
   try {
@@ -62,4 +94,4 @@ async function fetchData() {
 }
 fetchData();
 
-module.exports = { containerItems, fetchData };
+// module.exports = { containerItems, fetchData };
