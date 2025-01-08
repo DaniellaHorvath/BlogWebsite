@@ -85,12 +85,19 @@ body, html {
 }
 
 /* Carousel container with the list of the items */
+#slider-item {
+    display: flex;
+    justify-content: space-evenly;
+    gap: 0.71rem;
+    padding: 1.5rem;
+
+}
 
 .carousel {
     display: flex;
     justify-content: space-evenly;
     gap: 0.71rem;
-    padding: 0.71rem 0 0.71rem 0;
+    padding: 0.71rem 0.71rem 0 0;
     overflow: auto;
     white-space: normal;
 }
@@ -166,37 +173,30 @@ div {
 
 
 /* Kicker for the head/sub-article */
-.kicker-opt1,
-.head-kicker{
+.kicker-opt1{
     text-transform: uppercase;
 }
 
-.theme-blue .head-kicker,
 .theme-blue .kicker-opt1 {
     color: rgb(83, 163, 255);
 }
 
-.theme-purple .head-kicker,
 .theme-purple .kicker-opt1 {
     color: rgb(134, 48, 196);
 }
 
-.theme-green .head-kicker,
 .theme-green .kicker-opt1 {
     color: rgb(26, 147, 32);
 }
 
-.theme-red .head-kicker,
 .theme-red .kicker-opt1 {
     color: rgb(255, 0, 0);
 }
 
-.theme-orange .head-kicker,
 .theme-orange .kicker-opt1 {
     color: rgb(242, 107, 4);
 }
 
-.theme-pink .head-kicker,
 .theme-pink .kicker-opt1 {
     color: rgb(255, 0, 225);
 }
@@ -219,3 +219,5 @@ div {
     border-radius: 0.35rem;
     padding: 1.07rem 4.28rem 1.07rem 4.28rem;
 }
+
+

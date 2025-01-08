@@ -1,50 +1,64 @@
 const slider = document.getElementById("slider-items");
 
+
 function activeItem(el) {
     // Make the clicked item active
     // Ensure there is only one active item at a time
     console.log(el);
     document.querySelectorAll('.active').forEach(item => item.classList.remove('active'));
     el.querySelector('.auto-play').classList.add("active");
+    const themeColor = el.classList[1];
     console.log(el)
-    // Ensure there is only one active image at a time
-    // document.querySelectorAll('.active').forEach(item => item.classList.remove('active'));
-    // el.querySelector('.carousel-img').classList.add('active');
-
+    
     // Update the main kicker
     // Update the main text
     // Update the main image
 
     // Selected the main elements
-    const mainText = document.querySelector('.head-article');
-    const mainKicker = document.querySelector('.head-kicker');
-    const mainImage = document.querySelector('.player-img');
-    const mainAlt = document.querySelector('.player-img');
+    const titleContainer = document.querySelector('.head-title-container');
+    const headArticle = document.querySelector('.head-article');
+    const playerImage = document.querySelector('.player-img'); 
     
-    
-    // Select color of the theme
-    // const color = Array.from(el.classList).find(item => item.includes('theme-')).split('-')[1];
-    // const mainTheme = document.querySelector('.carousel-items');
-    // mainTheme.classList.remove('theme-blue');
-    // mainTheme.classList.add(`theme-${color}`);
-
     // Selected the clicked elements
     const newSrc = el.querySelector('.carousel-img').src;
-    const newAlt = el.querySelector('.carousel-img').alt;
+    console.log(newSrc);
     const newKicker = el.querySelector('.kicker-opt1').textContent;
-    const newText = el.querySelector('.sub-article').textContent; 
-
-    // Update the main elements    
-    mainText.innerHTML = newText;
-    mainKicker.innerHTML = newKicker;
-    mainImage.src = newSrc;
-    mainAlt.alt = newAlt
+    const newKickerText = el.querySelector('.kicker-text').textContent;
+    
+    // Update the main elements 
+    titleContainer.className = 'head-title-container';
+    titleContainer.classList.add(themeColor);
+    headArticle.innerHTML = `
+    <span class="kicker-opt1">${newKicker}</span>
+    <span class="kicker-text">${newKickerText}</span>
+    `
+    playerImage.src = newSrc;
+    
 
 }
 
 
+function headContent({src, alt, kicker, text, theme}) {
+  const content = document.querySelector('.head-content').innerHTML = `
+                          <div class="head-title-container theme-${theme}">
+                              <h1 class="head-title">New Stories On The Sun</h1>
+                            <div>
+                              <p class="head-article">
+                               <span class="kicker-opt1">${kicker}</span>
+                               <span class="kicker-text">${text}</span>
+                              </p>
+                            </div>
+                          </div>
+                          <div class="player-container">
+                            <button class="read-btn">Read Article</button>
+                            <img class="player-img" src="${src}" alt="${alt}">
+                          </div>`;  
+  return content;       
+}
+// console.log(headContent);
+
 function containerItems(time, src, alt, kicker, text, color) {
-  const container = `<div
+  const container = document.querySelector('.carousel').innerHTML =  `<div
                             class="carousel-items theme-${color}"
                             onclick="activeItem(this)"
                             id="slider-items">
@@ -56,34 +70,23 @@ function containerItems(time, src, alt, kicker, text, color) {
                             </span>
                             <img class="carousel-img" src="${src}" alt="${alt}">
                         </div>
-                        <div>
+                        <div >
                             <p class="sub-article">
-                            <span class="kicker-opt1">${kicker}</span>
-                            ${text}</p>
+                              <span class="kicker-opt1">${kicker}</span>
+                              <span class="kicker-text">${text}</span>
+                            </p>
                         </div>     
                     </div>
         </div>`;
   return container;
 }
 
-function headContent({src, alt, kicker, text, color}) {
-  const content = document.querySelector('.head-content').innerHTML = `
-                          <div class="head-title-container theme-${color}">
-                              <h1 class="head-title">New Stories On The Sun</h1>
-                            <div>
-                              <p class="head-article">
-                              <span class="head-kicker">${kicker}</span>
-                              <span>${text}</span>
-                              </p>
-                            </div>
-                          </div>
-                          <div class="player-container">
-                            <button class="read-btn">Read Article</button>
-                            <img class="player-img" src="${src}" alt="${alt}">
-                          </div>`;  
-  return content;       
+
+function viewVideosBtn(){
+  const viewVideos = document.querySelector('.view-btn-container').innerHTML = `
+                        <button class="view-btn">View More Videos</button>    
+  `
 }
-// console.log(headContent);
 
 async function fetchData() {
   try {
@@ -100,6 +103,7 @@ async function fetchData() {
     for (let i = 0; i < data.length; i++) {
       if( i === 0) {
         headContent(data[i]);
+        viewVideosBtn()
       }
       slider.innerHTML += containerItems(
         data[i].time,
