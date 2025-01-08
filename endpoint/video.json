@@ -1,8 +1,7 @@
   [
     {
         "time": "01:37",
-        "src": "./src/images/",
-        "video": "./src/images/209424_small.mp4",
+        "src": "/src/images/JoBidenmain.png",
         "alt": "Joe Motion Jo Biden",
         "kicker": "JOE MOTION",
         "theme": "blue",
