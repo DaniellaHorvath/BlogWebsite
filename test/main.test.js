@@ -1,4 +1,4 @@
-const { containerItems, fetchData } = require('./main.js');
+const { containerItems, fetchData } = require('../main.js');
 
 describ('containerItems', () => {
     it('should be a function', () => {

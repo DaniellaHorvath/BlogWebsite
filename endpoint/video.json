@@ -1,50 +1,56 @@
   [
     {
-        "time": "01:37",
-        "src": "/src/images/JoBidenmain.png",
-        "alt": "Joe Motion Jo Biden",
-        "kicker": "JOE MOTION",
-        "theme": "blue",
-        "text": "Joe Biden, 81, appear to FREEZE again - before Barack Obama comes to his rescue after truncates after"
-    },
-    {
-        "time": "01:15",
-        "src": "/src/images/DWS1.jpg",
-        "alt": "Strictly",
-        "kicker": "WALTZING OFF",
-        "theme": "purple",
-        "text": "Strictly fans point out star's 'big mistake' saying it's 'cost him a place in the final'"
-    },
-    {
-        "time": "01:08",
-        "src": "./src/images/Trump.jpg",
-        "alt": "Donald Trump",
-        "kicker": "KEIR EYED DANGER",
-        "theme": "green",
-        "text": "Keir Starmer will have hell to pay if UK helps arrest Netanyahu on ICC war crimes warrant, warns top Trump ally"
-    },
-    {
-        "time": "01:21",
-        "src": "./src/images/DWS1.jpg",
-        "alt": "Strictly",
-        "kicker": "SONG & DANCE",
-        "theme": "red",
-        "text": "Strictly fans claim couple have an 'unfair advantage' for Saturday's performance amid fix claims"
-    },
-    {
-        "time": "00:58",
-        "src": "./src/images/Lamborghini.jpg",
-        "alt": "Lamborghini",
-        "kicker": "STAR CAR",
-        "theme": "orange",
-        "text": "'One-off' Lamborghini with unique paint job & scissor doors was guest of honour at special event…then sold for £1million"
-    },
-    {
-        "time": "01:12",
-        "src": "./src/images/DWS.jpg",
-        "alt": "Strictly",
-        "kicker": "NOT TO TROT ",
+        "time": "00:12",
+        "img": "src/Images/Fuji.png",
+        "src": "src/Videos/Fuji.mp4",
+        "alt": "Fuji",
+        "kicker": "Exploring Japan",
         "theme": "pink",
-        "text": "Furious Strictly fans insist judges plotted to get couple axed and say they gave celeb 'a really hard time'"
+        "text": "The beauty of Mount Fuji, Japan's iconic mountain, revered for its symmetrical beauty and cultural significance."
+    },
+    {
+        "time": "00:15",
+        "img": "src/Images/JellyFish.png",
+        "src": "src/Videos/Jellyfish.mp4",
+        "alt": "Jellyfish",
+        "kicker": "Jellyfish Ballet",
+        "theme": "purple",
+        "text": "Marvel at the mesmerizing movements of jellyfish, some of nature's most ancient and enigmatic creatures."
+    },
+    {
+        "time": "00:06",
+        "img": "src/Images/Niagara.png",
+        "src": "src/Videos/Niagara.mp4",
+        "alt": "Niagara",
+        "kicker": "Niagara Falls",
+        "theme": "green",
+        "text": "Experience the majestic power and beauty of Niagara Falls, a natural wonder shared by Canada and the United States."
+    },
+    {
+        "time": "00:29",
+        "img": "src/Images/Sailboats.png",
+        "src": "src/Videos/Sailboats.mp4",
+        "alt": "Sailboats",
+        "kicker": "Sailboats",
+        "theme": "red",
+        "text": "Watch serene sailboats glide across the calm waters of a tranquil lake, a picturesque escape from the daily grind."
+    },
+    {
+        "time": "00:05",
+        "img": "src/Images/SunFlower.png",
+        "src": "src/Videos/SunFlowers.mp4",
+        "alt": "SunFlower",
+        "kicker": "Sunflowers",
+        "theme": "orange",
+        "text": "Enjoy the radiant beauty of sunflowers, nature's golden blooms that follow the sun's journey across the sky."
+    },
+    {
+        "time": "00:33",
+        "img": "src/Images/Waves.png",
+        "src": "src/Videos/Waves.mp4",
+        "alt": "Waves",
+        "kicker": "Waves",
+        "theme": "blue",
+        "text": "Feel the rhythm of the ocean as waves crash against the shore, a timeless melody of nature's force."
     }
 ]
