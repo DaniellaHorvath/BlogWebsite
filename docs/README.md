@@ -13,3 +13,5 @@ Skills: HTML, CSS
 - Use a loop to inject 6 items into the container
 
 Skills: Javascript (Strings and loops)
+
+https://videoplayerdani.netlify.app/
