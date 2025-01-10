@@ -8,8 +8,8 @@ function activeItem(el) {
     document.querySelectorAll('.active').forEach(item => item.classList.remove('active'));
     el.querySelector('.auto-play').classList.add("active");
     const themeColor = el.classList[1];
-    console.log(el)
-    
+    console.log(el.dataset.video);
+
     // Update the main kicker
     // Update the main text
     // Update the main image
@@ -32,21 +32,10 @@ function activeItem(el) {
     <span class="kicker-opt1">${newKicker}</span>
     <span class="kicker-text">${newKickerText}</span>
     `
-    playerImage.src = newSrc;
+    playerImage.src = el.dataset.video;
 }
 
-// function videoControls(){
-//   const video = document.querySelector('.player-img');
-//   video.addEventListener('click', () => {
-//     if(video.paused){
-//       video.play();
-//     }else{
-//       video.pause();
-//     }
-// });
-  
-
-function headContent({src, img, alt, kicker, text, theme}) {
+function headContent({src, kicker, text, theme}) {
   const content = document.querySelector('.head-content').innerHTML = `
                           <div class="head-title-container theme-${theme}">
                               <h1 class="head-title">New Stories On The Sun</h1>
@@ -59,18 +48,19 @@ function headContent({src, img, alt, kicker, text, theme}) {
                           </div>
                           <div class="player-container">
                             <button class="read-btn">Read Article</button>
-                            <video poster="${img}" class="player-img" controls>
-                              <source class="main-video" src="${src}" type="video/mp4" alt="${alt}">
+                            <video class="player-img" controls>
+                              <source class="main-video" src="${src}" type="video/mp4">
                             </video>
                           </div>`;  
   return content;       
 }
-// console.log(headContent);
+
 
 function containerItems(time, src, img, alt, kicker, text, color) {
   const container = document.querySelector('.carousel').innerHTML =  `<div
                             class="carousel-items theme-${color}"
                             onclick="activeItem(this)"
+                            data-video="${src}"
                             id="slider-items">
                            
                         <div class="carousel-img-container">
@@ -78,9 +68,7 @@ function containerItems(time, src, img, alt, kicker, text, color) {
                             <span class="auto-play">
                                 <em>&#9658; Now Playing</em>
                             </span>
-                            <video poster="${img}" class="carousel-img" controls>
-                              <source class="container-video" src="${src}" type="video/mp4" alt="${alt}">
-                            </video>
+                            <img src="${img}" class="carousel-img" alt="${alt}" />
                             
                         </div>
                         <div >
@@ -117,7 +105,6 @@ async function fetchData() {
       if( i === 0) {
         headContent(data[i]);
         viewVideosBtn()
-        // videoControls()
       }
       slider.innerHTML += containerItems(
         data[i].time,

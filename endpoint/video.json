@@ -1,8 +1,8 @@
   [
     {
         "time": "00:12",
-        "img": "Images/Fuji.png",
-        "src": "Videos/Fuji.mp4",
+        "img": "src/Images/Fuji.png",
+        "src": "src/Videos/Fuji.mp4",
         "alt": "Joe Motion Jo Biden",
         "kicker": "JOE MOTION",
         "theme": "blue",
@@ -10,8 +10,8 @@
     },
     {
         "time": "00:15",
-        "img": "Images/JellyFish.png",
-        "src": "Videos/Jellyfish.mp4",
+        "img": "src/Images/JellyFish.png",
+        "src": "src/Videos/Jellyfish.mp4",
         "alt": "Strictly",
         "kicker": "WALTZING OFF",
         "theme": "purple",
@@ -19,8 +19,8 @@
     },
     {
         "time": "00:06",
-        "img": "Images/Niagara.png",
-        "src": "Videos/Niagara.mp4",
+        "img": "src/Images/Niagara.png",
+        "src": "src/Videos/Niagara.mp4",
         "alt": "Donald Trump",
         "kicker": "KEIR EYED DANGER",
         "theme": "green",
@@ -28,8 +28,8 @@
     },
     {
         "time": "00:29",
-        "img": "Images/Sailboats.png",
-        "src": "Videos/Sailboats.mp4",
+        "img": "src/Images/Sailboats.png",
+        "src": "src/Videos/Sailboats.mp4",
         "alt": "Strictly",
         "kicker": "SONG & DANCE",
         "theme": "red",
@@ -37,8 +37,8 @@
     },
     {
         "time": "00:05",
-        "img": "Images/SunFlower.png",
-        "src": "Videos/SunFlowers.mp4",
+        "img": "src/Images/SunFlower.png",
+        "src": "src/Videos/SunFlowers.mp4",
         "alt": "Lamborghini",
         "kicker": "STAR CAR",
         "theme": "orange",
@@ -46,8 +46,8 @@
     },
     {
         "time": "00:33",
-        "img": "Images/Waves.png",
-        "src": "Videos/Waves.mp4",
+        "img": "src/Images/Waves.png",
+        "src": "src/Videos/Waves.mp4",
         "alt": "Strictly",
         "kicker": "NOT TO TROT ",
         "theme": "pink",
