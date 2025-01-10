@@ -7,12 +7,7 @@
 body, html {
     background-color: #fd1616;
     font-family: sans-serif;
-    /* height: 100%; */
     font-size: 14px;
-    /* @media (min-width: 768px) {
-        font-size: 14px;
-    } */
-
     @media (min-width: 768px) {
         font-size: 14px;
     }
@@ -30,8 +25,8 @@ body, html {
 .head-container {
     display: flex;
     flex-direction: column;
-    padding: 0.71rem;
-    border: 0.14rem solid #2b2b2b;
+    padding: 0.71rem 0.71rem 0 0.71rem;
+    /* border: 0.14rem solid #2b2b2b; */
 }
 
 .head-title-container {
@@ -52,12 +47,6 @@ body, html {
     padding-bottom: 0.71rem;
     text-shadow: 0rem 0.64rem 0.7rem rgba(0,0,0,0.63);
 }
-
-.head-article span{
-    text-transform: uppercase;
-    color: rgb(83, 163, 255);
-}
-
 
 /* Player Container */
 
@@ -80,7 +69,6 @@ body, html {
     object-fit: cover;
 }
 
-
 /* Read artricle button */
 .read-btn {
     padding: 0.71rem;
@@ -96,14 +84,20 @@ body, html {
     padding: 0.71rem;
 }
 
-
 /* Carousel container with the list of the items */
+#slider-item {
+    display: flex;
+    justify-content: space-evenly;
+    gap: 0.71rem;
+    padding: 1.5rem;
+
+}
 
 .carousel {
     display: flex;
     justify-content: space-evenly;
     gap: 0.71rem;
-    padding: 0.71rem 0 0.71rem 0;
+    padding: 0.71rem 0.71rem 0 0;
     overflow: auto;
     white-space: normal;
 }
@@ -132,9 +126,8 @@ body, html {
     text-align: center;
 }
 
-
 .auto-play {
-    display: flex;
+    display: none;
     height: 100%;
     width: 100%;
     font-size: 1.07rem;
@@ -143,11 +136,14 @@ body, html {
     background: rgba(30, 32, 30, 0.831);
 }
 
+.auto-play.active {
+    display: flex;
+}
+
 .auto-play em {
     margin: auto;
     font-style: normal;
 }
-
 
 .video-length {
     font-size: 0.71rem;
@@ -175,21 +171,35 @@ div {
     font-weight: bold;
 }
 
-.kicker-opt1 {
+
+/* Kicker for the head/sub-article */
+.kicker-opt1{
     text-transform: uppercase;
+}
+
+.theme-blue .kicker-opt1 {
     color: rgb(83, 163, 255);
 }
 
-.kicker-opt2 {
-    text-transform: uppercase;
+.theme-purple .kicker-opt1 {
     color: rgb(134, 48, 196);
 }
 
-.kicker-opt3 {
-    text-transform: uppercase;
+.theme-green .kicker-opt1 {
     color: rgb(26, 147, 32);
 }
 
+.theme-red .kicker-opt1 {
+    color: rgb(255, 0, 0);
+}
+
+.theme-orange .kicker-opt1 {
+    color: rgb(242, 107, 4);
+}
+
+.theme-pink .kicker-opt1 {
+    color: rgb(255, 0, 225);
+}
 
 /* View button container */
 
@@ -209,3 +219,5 @@ div {
     border-radius: 0.35rem;
     padding: 1.07rem 4.28rem 1.07rem 4.28rem;
 }
+
+
