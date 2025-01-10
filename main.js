@@ -48,7 +48,7 @@ function headContent({src, kicker, text, theme}) {
                           </div>
                           <div class="player-container">
                             <button class="read-btn">Read Article</button>
-                            <video class="player-img" controls>
+                            <video autoplay class="player-img" controls>
                               <source class="main-video" src="${src}" type="video/mp4">
                             </video>
                           </div>`;  
