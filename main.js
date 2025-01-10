@@ -20,7 +20,7 @@ function activeItem(el) {
     const playerImage = document.querySelector('.player-img'); 
     
     // Selected the clicked elements
-    const newSrc = el.querySelector('.carousel-img').src;
+    const newSrc = el.querySelector('.carousel-img').src; 
     console.log(newSrc);
     const newKicker = el.querySelector('.kicker-opt1').textContent;
     const newKickerText = el.querySelector('.kicker-text').textContent;
@@ -33,12 +33,20 @@ function activeItem(el) {
     <span class="kicker-text">${newKickerText}</span>
     `
     playerImage.src = newSrc;
-    
-
 }
 
+// function videoControls(){
+//   const video = document.querySelector('.player-img');
+//   video.addEventListener('click', () => {
+//     if(video.paused){
+//       video.play();
+//     }else{
+//       video.pause();
+//     }
+// });
+  
 
-function headContent({src, alt, kicker, text, theme}) {
+function headContent({src, img, alt, kicker, text, theme}) {
   const content = document.querySelector('.head-content').innerHTML = `
                           <div class="head-title-container theme-${theme}">
                               <h1 class="head-title">New Stories On The Sun</h1>
@@ -51,13 +59,15 @@ function headContent({src, alt, kicker, text, theme}) {
                           </div>
                           <div class="player-container">
                             <button class="read-btn">Read Article</button>
-                            <img class="player-img" src="${src}" alt="${alt}">
+                            <video poster="${img}" class="player-img" controls>
+                              <source class="main-video" src="${src}" type="video/mp4" alt="${alt}">
+                            </video>
                           </div>`;  
   return content;       
 }
 // console.log(headContent);
 
-function containerItems(time, src, alt, kicker, text, color) {
+function containerItems(time, src, img, alt, kicker, text, color) {
   const container = document.querySelector('.carousel').innerHTML =  `<div
                             class="carousel-items theme-${color}"
                             onclick="activeItem(this)"
@@ -68,7 +78,10 @@ function containerItems(time, src, alt, kicker, text, color) {
                             <span class="auto-play">
                                 <em>&#9658; Now Playing</em>
                             </span>
-                            <img class="carousel-img" src="${src}" alt="${alt}">
+                            <video poster="${img}" class="carousel-img" controls>
+                              <source class="container-video" src="${src}" type="video/mp4" alt="${alt}">
+                            </video>
+                            
                         </div>
                         <div >
                             <p class="sub-article">
@@ -104,10 +117,12 @@ async function fetchData() {
       if( i === 0) {
         headContent(data[i]);
         viewVideosBtn()
+        // videoControls()
       }
       slider.innerHTML += containerItems(
         data[i].time,
         data[i].src,
+        data[i].img,
         data[i].alt,
         data[i].kicker,
         data[i].text,
