@@ -1,3 +1,4 @@
+
 *, ::after, ::before, html {
     margin: 0;
     padding: 0;
@@ -8,14 +9,12 @@ body, html {
     background-color: #fff;
     font-family: sans-serif;
     font-size: 14px;
-    @media (min-width: 768px) {
-        font-size: 14px;
-    }
-
 }
 
+/* 16px = 1rem */
+
 #wrapper {
-    max-width: 73.14rem;
+    max-width: 73rem;
     margin: 0 auto;
     background-color: #fff;
 }
@@ -25,7 +24,7 @@ body, html {
 .head-container {
     display: flex;
     flex-direction: column;
-    padding: 0.71rem 0.71rem 0 0.71rem;
+    padding: 0.8rem 0.8rem 0 0.8rem;
     /* border: 0.14rem solid #2b2b2b; */
 }
 
@@ -35,17 +34,17 @@ body, html {
 }
 
 .head-title {
-    font-size: 3.6rem;
+    font-size: 3rem;
     text-transform: uppercase;
-    padding-bottom: 0.71rem;
+    padding-bottom: 0.8rem;
 }
 
 .head-article {
     width: 100%;
-    font-size: 1.78rem;
+    font-size: 1.8rem;
     font-weight: bold;
-    padding-bottom: 0.71rem;
-    text-shadow: 0rem 0.64rem 0.7rem rgba(0,0,0,0.63);
+    padding-bottom: 0.8rem;
+    text-shadow: 0rem 0.6rem 0.7rem rgba(0,0,0,0.63);
 }
 
 /* Player Container */
@@ -65,30 +64,27 @@ body, html {
 
 .player-container .player-img {
     width: 100%;
-    height: 39.28rem;
+    height: 40rem;
     object-fit: cover;
 }
 
 /* Read artricle button */
 .read-btn {
-    padding: 0.71rem;
+    padding: 0.8rem;
     background-color: rgb(20, 129, 237);
     color: #fff;
-    font-size: 1.07rem;
+    font-size: 1.1rem;
     font-weight: bold;
-    border: 0.14rem solid rgb(20, 129, 237);
-    border-radius: 0.35rem;
+    border: 0.13rem solid rgb(20, 129, 237);
+    border-radius: 0.3rem;
 }
 
-.read-btn {
-    padding: 0.71rem;
-}
 
 /* Carousel container with the list of the items */
 #slider-item {
     display: flex;
     justify-content: space-evenly;
-    gap: 0.71rem;
+    gap: 0.8rem;
     padding: 1.5rem;
 
 }
@@ -96,8 +92,8 @@ body, html {
 .carousel {
     display: flex;
     justify-content: space-evenly;
-    gap: 0.71rem;
-    padding: 0.71rem 0.71rem 0 0;
+    gap: 0.8rem;
+    padding: 0.8rem 0.8rem 0 0;
     overflow: auto;
     white-space: normal;
 }
@@ -130,7 +126,7 @@ body, html {
     display: none;
     height: 100%;
     width: 100%;
-    font-size: 1.07rem;
+    font-size: 1.1rem;
     color: #fff;
     font-style: normal;
     background: rgb(30 32 30 / 84%);
@@ -146,15 +142,15 @@ body, html {
 }
 
 .video-length {
-    font-size: 0.71rem;
+    font-size: 0.7rem;
     color: #fff;
     /* border: #2b2b2b 0.14rem solid; */
     background: rgba(30, 32, 30, 0.727);
-    padding: 0.28rem;
+    padding: 0.3rem;
 }
 
 .carousel-img {
-    width: 17.5rem;
+    width: 18rem;
     height: 10rem;    
     object-fit: cover;  
 }
@@ -167,7 +163,7 @@ div {
 
 .sub-article {
     font-size: 1rem;
-    padding: 0.71rem 0 0.71rem 0;
+    padding: 0.8rem 0 0.8rem 0;
     font-weight: bold;
 }
 
@@ -212,12 +208,141 @@ div {
 
 .view-btn {
     background-color: rgb(20, 129, 237);
-    color: #fff;
-    font-size: 1.07rem;
-    font-weight: bold;
     border:  0.14rem solid rgb(20, 129, 237);
     border-radius: 0.35rem;
     padding: 1.07rem 4.28rem 1.07rem 4.28rem;
 }
+
+.view-btn, a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 1.07rem;
+    font-weight: bold;
+
+}
+
+/* Media quireies */
+ @media (max-width: 768px) {
+    .head-title {
+        font-size: 2.5rem;
+    }
+
+    .head-article {
+        font-size: 1.6rem;
+    }
+
+    .player-container .player-img {
+        height: 29rem;
+    }
+
+    .read-btn {
+        padding: 0.7rem;
+        font-size: 0.9rem;
+    }
+
+    a {
+        font-size: 0.9rem;
+    }
+
+    .carousel-img {
+        width: 14rem;
+        height: 8rem;
+    }
+
+    .auto-play{
+        font-size: 0.9rem;
+    }
+
+    .sub-article {
+        font-size: 0.9rem;
+    }
+
+    .view-btn {
+        padding: 0.7rem 4rem 0.7rem 4rem;
+    }
+ }
+
+ @media (max-width: 640px){
+    .head-title {
+        font-size: 2.5rem;
+    }
+
+    .head-article {
+        font-size: 1.5rem;
+    }
+
+    .player-container .player-img {
+        height: 24rem;
+    }
+    .read-btn {
+        padding: 0.7rem;
+        font-size: 0.9rem;
+    }
+
+    .auto-play{
+        font-size: 0.8rem;
+    }
+
+    a {
+        font-size: 0.9rem;
+    }
+
+    .carousel-img {
+        width: 12.5rem;
+        height: 7rem;
+    }
+
+    .sub-article {
+        font-size: 0.8rem;
+    }
+
+    .view-btn {
+        padding: 0.8rem 3.5rem 0.8rem 3.5rem;
+    }
+ }
+
+@media (max-width: 480px){
+    .head-title {
+        font-size: 1.8rem;
+    }
+
+    .head-article {
+        font-size: 1rem;
+    }
+
+    .player-container .player-img {
+        height: 20rem;
+    }
+
+    .read-btn {
+        padding: 0.4rem;
+        font-size: 0.4rem;
+    }
+
+    a {
+        font-size: 0.7rem;
+    }
+
+    .video-length {
+        font-size: 0.6rem;
+    }
+
+    .auto-play{
+        font-size: 0.6rem;
+    }
+
+    .carousel-img {
+        width: 10rem;
+        height: 6rem;
+    }
+
+    .sub-article {
+        font-size: 0.7rem;
+    }
+
+    .view-btn {
+        padding: 0.4rem 1.8rem 0.4rem 1.8rem;
+    }
+ }
 
 

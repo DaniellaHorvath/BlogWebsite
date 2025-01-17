@@ -47,7 +47,7 @@ function headContent({src, kicker, text, theme}) {
                             </div>
                           </div>
                           <div class="player-container">
-                            <button class="read-btn">Read Article</button>
+                            <button class="read-btn"><a href="readArticle/readArticle.html" target="_blank">Read Article</a></button>
                             <video autoplay class="player-img" controls>
                               <source class="main-video" src="${src}" type="video/mp4">
                             </video>
@@ -85,7 +85,7 @@ function containerItems(time, src, img, alt, kicker, text, color) {
 
 function viewVideosBtn(){
   const viewVideos = document.querySelector('.view-btn-container').innerHTML = `
-                        <button class="view-btn">View More Videos</button>    
+                        <button class="view-btn"><a href="videoLibrary/videoLibrary.html" target="_blank">View More Videos</a></button>    
   `
 }
 
