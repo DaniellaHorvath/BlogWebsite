@@ -1,8 +1,8 @@
   [
     {
         "time": "00:12",
-        "img": "src/Images/Fuji.png",
-        "src": "src/Videos/Fuji.mp4",
+        "img": "https://ik.imagekit.io/fwgjmnvnl/VideoPlayer%20-IMG/Fuji.png?tr=w-252,h-140",
+        "src": "https://ik.imagekit.io/fwgjmnvnl/VideoPlayer%20-%20MP4/Fuji.mp4",
         "alt": "Fuji",
         "kicker": "Exploring Japan",
         "theme": "pink",
@@ -10,8 +10,8 @@
     },
     {
         "time": "00:15",
-        "img": "src/Images/JellyFish.png",
-        "src": "src/Videos/Jellyfish.mp4",
+        "img": "https://ik.imagekit.io/fwgjmnvnl/VideoPlayer%20-IMG/JellyFish.png?tr=w-252,h-140",
+        "src": "https://ik.imagekit.io/fwgjmnvnl/VideoPlayer%20-%20MP4/Jellyfish.mp4",
         "alt": "Jellyfish",
         "kicker": "Jellyfish Ballet",
         "theme": "purple",
@@ -19,8 +19,8 @@
     },
     {
         "time": "00:06",
-        "img": "src/Images/Niagara.png",
-        "src": "src/Videos/Niagara.mp4",
+        "img": "https://ik.imagekit.io/fwgjmnvnl/VideoPlayer%20-IMG/Niagara.png?tr=w-252,h-140",
+        "src": "https://ik.imagekit.io/fwgjmnvnl/VideoPlayer%20-%20MP4/Niagara.mp4",
         "alt": "Niagara",
         "kicker": "Niagara Falls",
         "theme": "green",
@@ -28,8 +28,8 @@
     },
     {
         "time": "00:29",
-        "img": "src/Images/Sailboats.png",
-        "src": "src/Videos/Sailboats.mp4",
+        "img": "https://ik.imagekit.io/fwgjmnvnl/VideoPlayer%20-IMG/Sailboats.png?tr=w-252,h-140",
+        "src": "https://ik.imagekit.io/fwgjmnvnl/VideoPlayer%20-%20MP4/Sailboats.mp4",
         "alt": "Sailboats",
         "kicker": "Sailboats",
         "theme": "red",
@@ -37,8 +37,8 @@
     },
     {
         "time": "00:05",
-        "img": "src/Images/SunFlower.png",
-        "src": "src/Videos/SunFlowers.mp4",
+        "img": "https://ik.imagekit.io/fwgjmnvnl/VideoPlayer%20-IMG/SunFlower.png?tr=w-252,h-140",
+        "src": "https://ik.imagekit.io/fwgjmnvnl/VideoPlayer%20-%20MP4/SunFlowers.mp4",
         "alt": "SunFlower",
         "kicker": "Sunflowers",
         "theme": "orange",
@@ -46,8 +46,8 @@
     },
     {
         "time": "00:33",
-        "img": "src/Images/Waves.png",
-        "src": "src/Videos/Waves.mp4",
+        "img": "https://ik.imagekit.io/fwgjmnvnl/VideoPlayer%20-IMG/Waves.png?tr=w-252,h-140",
+        "src": "https://ik.imagekit.io/fwgjmnvnl/VideoPlayer%20-%20MP4/Waves.mp4",
         "alt": "Waves",
         "kicker": "Waves",
         "theme": "blue",

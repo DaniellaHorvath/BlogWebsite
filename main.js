@@ -10,10 +10,6 @@ function activeItem(el) {
     const themeColor = el.classList[1];
     console.log(el.dataset.video);
 
-    // Update the main kicker
-    // Update the main text
-    // Update the main image
-
     // Selected the main elements
     const titleContainer = document.querySelector('.head-title-container');
     const headArticle = document.querySelector('.head-article');
@@ -47,7 +43,7 @@ function headContent({src, kicker, text, theme}) {
                             </div>
                           </div>
                           <div class="player-container">
-                            <button class="read-btn"><a href="readArticle/readArticle.html" target="_blank">Read Article</a></button>
+                            <button class="read-btn" onclick="onClickRead()">Read Article</button>
                             <video autoplay class="player-img" controls>
                               <source class="main-video" src="${src}" type="video/mp4">
                             </video>
@@ -85,8 +81,26 @@ function containerItems(time, src, img, alt, kicker, text, color) {
 
 function viewVideosBtn(){
   const viewVideos = document.querySelector('.view-btn-container').innerHTML = `
-                        <button class="view-btn"><a href="videoLibrary/videoLibrary.html" target="_blank">View More Videos</a></button>    
+                        <button class="view-btn" onclick="onClickView()">View More Videos</button>       
   `
+ 
+  return viewVideos;
+}
+
+function onClickView (){
+  const button = document.querySelector('.view-btn');
+
+  button.addEventListener('click', function() {
+  window.open('src/videoLibrary/videoLibrary.html', '_blank');
+})
+}
+
+function onClickRead (){
+  const button = document.querySelector('.read-btn');
+
+  button.addEventListener('click', function() {
+  window.open('src/readArticle/readArticle.html', '_blank');
+})
 }
 
 async function fetchData() {
