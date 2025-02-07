@@ -70,6 +70,8 @@ body, html {
 
 /* Read artricle button */
 .read-btn {
+    position: absolute;
+    z-index: 10;
     padding: 0.8rem;
     background-color: rgb(20, 129, 237);
     color: #fff;
@@ -195,6 +197,7 @@ div {
 
 .theme-pink .kicker-opt1 {
     color: rgb(255, 0, 225);
+    color: rgb(0, 128, 0);
 }
 
 /* View button container */
@@ -213,7 +216,7 @@ div {
     padding: 1.07rem 4.28rem 1.07rem 4.28rem;
 }
 
-.view-btn, a {
+.view-btn {
     text-decoration: none;
     color: #fff;
     font-size: 1.07rem;
