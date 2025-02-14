@@ -1,0 +1,114 @@
+/* ************************* */
+/* Hero section */
+/* ************************* */
+
+.section-blog-hero {
+    position: relative;
+    /* max-width: auto; */
+    height: 50rem;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.section-blog-hero::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url("/src/images/Fuji.png");
+    filter: blur(6px);
+    z-index: -1;
+    background-repeat: no-repeat; /* Prevents tiling */
+    background-position: center;
+}
+
+.blog-hero {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.blog-hero-textbox {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    max-width: 130rem;
+    gap: 4rem;
+}
+
+.blog-heading-primary {
+    font-size: 4rem;
+    line-height: 1.4;
+    color: #ffff;
+    align-items: center;
+    text-align: center;
+}
+
+.blog-hero-description {
+    font-size: 1.2rem;
+    text-align: center;
+    font-weight: 600;
+    line-height: 1.6;
+    color: #ffff;
+    z-index: 1;
+}
+
+.blog-footer{
+    /* padding: 12.8rem 0; */
+    padding: 3rem 0;
+    background-image: linear-gradient(to right, #BDBDBD, #2e2009);
+    color: #ffff;
+}
+
+
+.blog-footer-heading {
+    font-size: 1.4rem;
+    margin-bottom: 3.2rem;
+    font-weight: 600;
+}
+
+/* ************************* */
+/* Blog section */
+/* ************************* */
+
+.blog-container {
+    padding: 4rem 0;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    justify-content: center;
+    gap: 8rem;
+}
+
+.blog-article {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+}
+h1 {
+    font-size: 1.8rem;
+    color: #1B263B;
+}
+
+article {
+    font-size: 1.2rem;
+    color: #1B263B;
+    line-height: 1.2;
+}
+
+.blog-btn {
+    font-size: 1.4rem;
+    font-weight: 600;
+    color: #038577;
+    text-decoration: none;
+    text-align:  left;
+}
+
+.blog-image {
+    height: 14rem;
+    justify-content: right;
+}

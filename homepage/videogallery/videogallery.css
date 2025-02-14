@@ -1,0 +1,17 @@
+.videogallery-hero {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.videogallery-hero {
+    padding: 0 6rem;
+}
+
+.videogallery-heading-primary {
+    font-size: 4rem;
+    line-height: 1.4;
+    color: #ffff;
+    align-items: center;
+    text-align: center;
+}
