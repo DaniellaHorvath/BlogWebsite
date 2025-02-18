@@ -3,13 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About NatureSphere</title>
+    <title>Blog</title>
 
     <meta name="description" content="Explore the beauty of nature with NatureSphere! Discover breathtaking landscapes, hidden wonders, and captivating 
     stories while immersing yourself in stunning visuals. Join our journey to connect with nature and stay inspired. ">
 
-    <link href="/src/images/NSlogo.2.3.jpg" rel="icon">
-    <link href="/homepage/homepage.css" rel="stylesheet">
+    <link href="/images/NSlogo.2.3.jpg" rel="icon">
+    <link href="/css/homepage.css" rel="stylesheet">
+    <link href="/css/blog.css" rel="stylesheet">
 
     <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
     <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
@@ -17,45 +18,63 @@
 <body>
     <main>
         <header class="header">
-                <a href=""><img class="logo" src="/src/images/NSlogo.2.3.jpg" alt=""></a>
+                <a href="/"><img class="logo" src="/images/NSlogo.2.3.jpg" alt=""></a>
                 <nav class="main-nav">
                     <ul class="main-nav-list">
-                        <li><a href="/homepage/home.html" class="main-nav-link">Home</a></li>
-                        <li><a href="/homepage/blogpage/blog.html" class="main-nav-link">Blog</a></li>
-                        <li><a href="/homepage/videogallery/videogallery.html" class="main-nav-link">Video Gallery</a></li>
-                        <li><a href="#" class="main-nav-link">About</a></li>
-                        <li><a href="/homepage/home.html" class="main-nav-link nav-sign-up">Sign up</a></li>
+                        <li><a href="/" class="main-nav-link">Home</a></li>
+                        <li><a href="#" class="main-nav-link">Blog</a></li>
+                        <li><a href="/videogallery/" class="main-nav-link">Video Gallery</a></li>
+                        <li><a href="/about/" class="main-nav-link">About</a></li>
+                        <li><a href="/" class="main-nav-link nav-sign-up">Sign up</a></li>
                     </ul>
                 </nav>
         </header>
         
-            <section class="section-hero">
+            <section class="section-blog-hero">
                 <!-- <video autoplay muted loop class="hero-background">
-                    <source src="/src/video/Waves.mp4" type="video/mp4">
+                    <source src="/video/Waves.mp4" type="video/mp4">
                 </video> -->
-                <div class="hero">
-                    <div class="hero-img-box">
+                <div class="blog-hero">
+                    <!-- <div class="hero-img-box">
                         <picture>
-                            <img class="hero-img" src="/src/images/image-1000x1000.jpg" alt="Floating JellyFish">
+                            <img class="hero-img" src="/images/image-1000x1000.jpg" alt="Floating JellyFish">
                         </picture>
-                    </div>
-                    <div class="hero-text-box">
-                        <h1 class="heading-primary">
-                            Welcome to NatureSphere
+                    </div> -->
+                    <div class="blog-hero-textbox">
+                        <h1 class="blog-heading-primary">
+                            Explore, Discover, Inspire!
                         </h1>
-                        <p class="hero-description">
-                            🌿 Discover breathtaking landscapes, hidden wonders, and captivating 
-                            stories while immersing yourself in stunning visuals.
+                        <p class="blog-hero-description">
+                            🌍📖 Dive into captivating stories of nature’s wonders, hidden gems, and breathtaking adventures. 
+                            <br>From towering mountains to serene oceans, let the beauty of our planet spark your curiosity. 
                         </p>
+                    </div>
+                </div>
+            </section>
+
+            <section>
+                <div class="container">
+                    <div class="blog-container">
+                        <div class="blog-article">
+                            <h1>🌊 Witness the Power of Niagara Falls 🇨🇦✨</h1>
+                            <article>One of the world’s most breathtaking natural wonders, Niagara Falls roars with unstoppable 
+                                energy. With millions of gallons plunging every second, its misty cascades and thundering waters 
+                                create a mesmerizing spectacle of nature’s raw power. 🌊🌈️
+                            </article>
+                            <a href="/articlepage/article.html" class="blog-btn">Continue to read</a>
+                        </div>
+                        <div>
+                            <img class="blog-image" src="/images/Niagara.png" alt="Niagara waterfall">
+                        </div>
                     </div>
                 </div>
             </section>
     </main>
 
-    <footer class="footer">
-        <div class=" container grid grid-footer">
+    <footer class="blog-footer">
+        <div class="container grid grid-footer">
             <div class="logo-col">
-                <a href=""><img class="footer-logo" src="/src/images/NSlogo.2.3.jpg" alt=""></a>
+                <a href=""><img class="footer-logo" src="/images/NSlogo.2.3.jpg" alt=""></a>
                     <ul class="social-logos">
                         <li>
                             <a class="footer-link" href="#"
@@ -100,7 +119,7 @@
                 </div>
 
                 <div class="contact-col">
-                    <p class="footer-heading">Contact us</p>
+                    <p class="blog-footer-heading">Contact us</p>
                     <ul class="footer-nav">
                         <li>
                             <a class="footer-link">hello@naturesphere.com</a>
@@ -125,22 +144,22 @@
                 </div>
 
                 <div class="website-col">
-                    <p class="footer-heading">Website</p>
+                    <p class="blog-footer-heading">Website</p>
                     <ul class="footer-nav">
                         <li>
-                            <a class="footer-link visited" href="/homepage/home.html">Home</a>
+                            <a class="footer-link visited" href="/">Home</a>
                         </li>
                         <li>
-                            <a class="footer-link visited" href="/homepage/blogpage/blog.html">Blog</a>
+                            <a class="footer-link visited" href="#">Blog</a>
                         </li>
                         <li>
-                            <a class="footer-link visited" href="/homepage/videogallery/videogallery.html">Video Gallery</a>
+                            <a class="footer-link visited" href="/videogallery/">Video Gallery</a>
                         </li>
                         <li>
-                            <a class="footer-link visited" href="#">About</a>
+                            <a class="footer-link visited" href="/about/">About</a>
                         </li>
                         <li>
-                            <a class="footer-link visited" href="/homepage/home.html">Sign up</a>
+                            <a class="footer-link visited" href="/">Sign up</a>
                         </li>
                     </ul>
                 </div>
