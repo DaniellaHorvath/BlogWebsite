@@ -136,68 +136,68 @@ a {
 } */
 
 .section-hero {
-    position: relative;
-    /* max-width: auto; */
+    max-width: auto;
     height: 50rem;
     overflow: hidden;
     display: flex;
-    justify-content: center;
     align-items: center;
+    justify-content: center;
+    overflow: hidden;
 }
-
-.section-hero::before {
-    content: "";
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    background-image: url("/images/Waves.png");
-    filter: blur(6px);
-    z-index: -1;
-    background-repeat: no-repeat; /* Prevents tiling */
-    background-position: center;
-}
-
-/* .hero-background {
-    background-image: url("/images/Waves.png");
-    max-width: auto;
-    height: 40rem;
-    filter: blur(6px);
-    padding: 9.6rem 0 9.6rem 0; 
-    position: relative;
-} */
 
 .hero-img {
     height: 45rem;
+    
 }
 
 .hero {
-    max-width: 130rem;
+    /* max-width: 130rem;
     margin: 0 auto;
     padding: 0 3.2rem;
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 4rem;
     align-items: center;
-    z-index: 1;
+    z-index: 1; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+    width: 100%;
+    height: 100%;
+    position: relative;
 }
 
+.hero-background {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: absolute;
+    filter: blur(6px);
+    z-index: -1;
+}
 
-.hero-img-box {
+/* .hero-textbox {
+    display: flex;
+} */
+
+
+/* .hero-img-box {
     display: flex;
     justify-content: center;
-}
+    width: 100%;
+    height: 100%;
+} */
 
 .heading-primary {
     font-size: 4rem;
     line-height: 1.05;
     margin-bottom: 3.2rem;
-    color: #ffff;
+    color: #fff;
 }
 
 .hero-description {
-    font-size: 1.2rem;
+    font-size: 1.4rem;
     font-weight: 600;
     line-height: 1.6;
     margin-bottom: 4.8rem;
@@ -255,17 +255,26 @@ a {
     flex-direction: column;
     justify-content: center;
     gap: 1.4rem;
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 30px 60px -12px, rgba(0, 0, 0, 0.3) 0px 18px 36px -18px;
+    transition: all 0.5s;
+    border-radius: 0.5rem;
+}
 
+.art-col:hover {
+    transform: translateY(-0.5rem);
 }
 
 .art-img {
     height: 14rem;
-    border-radius: 0.5rem;
+    border-top-left-radius: 0.5rem;
+    border-top-right-radius: 0.5rem;
+    /* border-radius: 0.5rem; */
 }
 
 .art-date {
     font-size: 1rem;
     font-weight: 500;
+    padding: 0.5rem;
 }
 
 .art-descr {
@@ -273,24 +282,7 @@ a {
     font-weight: 300;
     line-height: 1.6;
     text-align: left;
-}
-
-.btn-container {
-    display: flex;
-    justify-content: center;
-    padding: 4rem 0;
-}
-
-.btn {
-    align-items: center;
-    font-size: 1.2rem;
-    font-weight: 700;
-    background-color: #1A4D58;
-    color: #ffff;
-    border:  0.14rem solid #1A4D58;
-    border-radius: 0.5rem;
-    padding: 1rem 6rem 1rem 6rem;
-    
+    padding: 0.5rem;
 }
 
 .kicker-1 {
@@ -310,12 +302,33 @@ a {
 
 .blogger-section {
     display: flex;
-    gap: 2rem;
+    gap: 1rem;
     align-items: center;
+}
+
+.blogger-section {
+    padding: 0 0 1.8rem 1.8rem;
 }
 
 .blogger-img {
     height: 3rem;
+}
+
+.btn-container {
+    display: flex;
+    justify-content: center;
+    padding: 4rem 0;
+}
+
+.btn {
+    align-items: center;
+    font-size: 1.2rem;
+    font-weight: 700;
+    background-color: #1A4D58;
+    color: #ffff;
+    border:  0.14rem solid #1A4D58;
+    border-radius: 0.5rem;
+    padding: 1rem 6rem 1rem 6rem;
 }
 
 .btn:hover, .btn:active {
@@ -378,6 +391,7 @@ a {
 
 .gallery-img:hover {
     transform: scale(1.1);
+    
 }
 
 /* ************************* */
@@ -397,17 +411,22 @@ a {
 .testimonials {
     display: flex;
     flex-direction: column;
-    gap: 4rem;
-    padding: 4rem 2rem;
+    gap: 2rem;
+    padding: 2rem;
     border-radius: 0.5rem;
     box-shadow: rgba(50, 50, 93, 0.25) 0px 30px 60px -12px, rgba(0, 0, 0, 0.3) 0px 18px 36px -18px;
+    transition: all 0.5s;
+}
+
+.testimonials:hover {
+    transform: translateY(-0.5rem);
 }
 
 .testimonial-section {
     display: flex;
     justify-content: left;
-    align-items: end;
-    gap: 2rem;
+    align-items: center;
+    gap: 1rem;
 }
 
 .testimonial-section span {
@@ -416,7 +435,7 @@ a {
 }
 
 .testimonial-img {
-    height: 5rem;
+    height: 4rem;
 }
 
 .testimonial-art {
@@ -550,6 +569,10 @@ a {
     flex-direction: column;
     gap: 3.2rem;
 
+}
+
+.footer-logo-container {
+    display: flex;
 }
 
 .footer-logo {

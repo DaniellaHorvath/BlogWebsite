@@ -105,7 +105,7 @@ function onClickRead (){
 
 async function fetchData() {
   try {
-    const response = await fetch("/endpoint/video.json");
+    const response = await fetch("endpoint/video.json");
 
     if (!response.ok) {
       throw new Error(
