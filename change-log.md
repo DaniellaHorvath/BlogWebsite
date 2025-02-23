@@ -8,7 +8,7 @@
 - JAMstack: what it is. (J)SON (A)PI and (M)arkup. And we looked at a bunch of Static Site Generators (SSG) on their website, and picked 11ty.
 - 11ty: (JavaScript SSG) we did the 'getting started' excercise, and covered the fundimentals of NODE, NPM, NPX, to create an MD file and parse the file into HTML.
 - We trouble shooting `live-reload` config (in VSCode): How to read an error message, what the error is telling us, and how to fix the issue.
-- Discussed `python3` simple webserver VS `liveReload` and the importance of the `root` directory setup.
+- Discussed `python3` simple webserver VS `liveReload` and the importance of the `root` directory setup. And how this correlates to the CI/CD `Base folder` on Netlify.
 
 __This week's homework:__
 - Finish creating the static HTML/CSS website
