@@ -1,4 +1,3 @@
-
 # Dani's video project
 
 
@@ -34,7 +33,7 @@ __This week's homework:__
 
 ---
 
-![Figma Screenshot](./figma-website-design.png)
+![Figma Screenshot](./docs/figma-website-design.png)
 
 
 ## Static HTML user interface
