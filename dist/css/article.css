@@ -11,10 +11,10 @@
 }
 
 .art-date {
-    font-size: 1.2rem;
+    font-size: 1rem;
     color: #1B263B;
-    font-weight: 100;
-    padding: 0 0 0 2.2rem;
+    font-weight: 500;
+    padding: 0.5rem;
 }
 
 .art-icon {
@@ -26,22 +26,18 @@ h1 {
     color: #1B263B;
 }
 
-p {
+.sub-art {
     font-size: 1.4rem;
     font-weight: 300;
     color: #1B263B;
     line-height: 1.6;
 }
 
-.blog-art-image-container{
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    overflow: hidden;
-}
-
 .blog-art-image {
-    height: 80rem;
+    display: block;
+    width: 100%;
+    height: 45rem;
+    object-fit: cover;
 }
 
 .sub-section {
@@ -60,8 +56,8 @@ p {
 }
 
 .sub-art-img {
-    width: 85%;
-    height: 85%;
+    width: 80%;
+    height: 35rem;
     object-fit: cover;
     overflow: hidden;
     box-shadow: rgba(50, 50, 93, 0.25) 0px 30px 60px -12px, rgba(0, 0, 0, 0.3) 0px 18px 36px -18px;

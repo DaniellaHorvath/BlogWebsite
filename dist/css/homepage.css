@@ -475,9 +475,8 @@ a {
 }
   
 .cta-img-box {
+    display: block;
     height: 34rem;
-    background-size: cover;
-    background-position: center;
     border-top-right-radius: 0.5rem;
     border-bottom-right-radius: 0.5rem;
 }
