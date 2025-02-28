@@ -62,7 +62,7 @@
 }
 
 .blog-hero-description {
-    font-size: 1.2rem;
+    font-size: 1.4rem;
     text-align: center;
     font-weight: 600;
     line-height: 1.6;
@@ -136,32 +136,10 @@ article {
     color: #1B263B;
 }
 
-.blog-img-container {
-    display: flex;
-    justify-content: stretch;
-}
-
 .blog-image {
-    /* height: 14rem; */
+    display: block;
     width: 100%;
-    height: 100%;
+    height: 20rem;
     object-fit: cover;
 }
 
-/* ************************* */
-/* Footer */
-/* ************************* */
-
-.blog-footer{
-    /* padding: 12.8rem 0; */
-    padding: 3rem 0;
-    background-image: linear-gradient(to right, #BDBDBD, #2e2009);
-    color: #ffff;
-}
-
-
-.blog-footer-heading {
-    font-size: 1.4rem;
-    margin-bottom: 3.2rem;
-    font-weight: 600;
-}

@@ -33,21 +33,22 @@ function activeItem(el) {
 
 function headContent({src, kicker, text, theme}) {
   const content = document.querySelector('.head-content').innerHTML = `
+                          <div class="player-container">
+                            <button class="read-btn" onclick="onClickRead()">Read Article</button>
+                            <video autoplay class="player-img" controls>
+                              <source class="main-video" src="${src}" type="video/mp4">
+                            </video>
+                          </div>
+
                           <div class="head-title-container theme-${theme}">
-                              <h1 class="head-title">New Stories On The Sun</h1>
-                            <div>
+                            <div class="head-article-container">
                               <p class="head-article">
                                <span class="kicker-opt1">${kicker}</span>
                                <span class="kicker-text">${text}</span>
                               </p>
                             </div>
                           </div>
-                          <div class="player-container">
-                            <button class="read-btn" onclick="onClickRead()">Read Article</button>
-                            <video autoplay class="player-img" controls>
-                              <source class="main-video" src="${src}" type="video/mp4">
-                            </video>
-                          </div>`;  
+                          `;  
   return content;       
 }
 
@@ -58,7 +59,7 @@ function containerItems(time, src, img, alt, kicker, text, color) {
                             onclick="activeItem(this)"
                             data-video="${src}"
                             id="slider-items">
-                           
+                        <div class="video-container">
                         <div class="carousel-img-container">
                             <span class="video-length">${time}</span>
                             <span class="auto-play">
@@ -67,25 +68,18 @@ function containerItems(time, src, img, alt, kicker, text, color) {
                             <img src="${img}" class="carousel-img" alt="${alt}" />
                             
                         </div>
-                        <div >
+                        <div class="article-container">
                             <p class="sub-article">
                               <span class="kicker-opt1">${kicker}</span>
                               <span class="kicker-text">${text}</span>
                             </p>
-                        </div>     
+                        </div> 
+                        </div>    
                     </div>
         </div>`;
   return container;
 }
 
-
-function viewVideosBtn(){
-  const viewVideos = document.querySelector('.view-btn-container').innerHTML = `
-                        <button class="view-btn" onclick="onClickView()">View More Videos</button>       
-  `
- 
-  return viewVideos;
-}
 
 function onClickView (){
   const button = document.querySelector('.view-btn');
@@ -99,13 +93,14 @@ function onClickRead (){
   const button = document.querySelector('.read-btn');
 
   button.addEventListener('click', function() {
-  window.open('src/readArticle/readArticle.html', '_blank');
+  window.open('/articlepage/index.html', '_blank');
 })
 }
 
 async function fetchData() {
   try {
-    const response = await fetch("endpoint/video.json");
+    const response = await fetch("/endpoint/video.json");
+    
 
     if (!response.ok) {
       throw new Error(
@@ -118,7 +113,6 @@ async function fetchData() {
     for (let i = 0; i < data.length; i++) {
       if( i === 0) {
         headContent(data[i]);
-        viewVideosBtn()
       }
       slider.innerHTML += containerItems(
         data[i].time,
