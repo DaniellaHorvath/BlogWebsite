@@ -1,0 +1,56 @@
+  [
+    {
+        "time": "00:12",
+        "img": "https://ik.imagekit.io/fwgjmnvnl/VideoPlayer%20-IMG/Fuji.png?tr=w-390,h-230",
+        "src": "https://ik.imagekit.io/fwgjmnvnl/VideoPlayer%20-%20MP4/Fuji.mp4",
+        "alt": "Fuji",
+        "kicker": "🏔️ Exploring Japan",
+        "theme": "pink",
+        "text": "Japan’s sacred peak, Mount Fuji stands tall with its snow-capped summit, inspiring adventurers and artists with its timeless elegance."
+    },
+    {
+        "time": "00:15",
+        "img": "https://ik.imagekit.io/fwgjmnvnl/VideoPlayer%20-IMG/JellyFish.png?tr=w-390,h-230",
+        "src": "https://ik.imagekit.io/fwgjmnvnl/VideoPlayer%20-%20MP4/Jellyfish.mp4",
+        "alt": "Jellyfish",
+        "kicker": "🪼 Jellyfish Ballet",
+        "theme": "purple",
+        "text": "Gliding through the ocean, jellyfish captivate with their translucent forms and graceful, otherworldly movements in waters worldwide."
+    },
+    {
+        "time": "00:06",
+        "img": "https://ik.imagekit.io/fwgjmnvnl/VideoPlayer%20-IMG/NiagaraFall.png?tr=w-390,h-230",
+        "src": "https://ik.imagekit.io/fwgjmnvnl/VideoPlayer%20-%20MP4/NiagaraFall.mp4?updatedAt=1740756072904",
+        "alt": "Niagara",
+        "kicker": "🌊 Niagara Falls",
+        "theme": "green",
+        "text": "A roaring cascade of power, Niagara Falls straddles the U.S.-Canada border, mesmerizing visitors with its endless mist and thunderous beauty."
+    },
+    {
+        "time": "00:29",
+        "img": "https://ik.imagekit.io/fwgjmnvnl/VideoPlayer%20-IMG/Sailboats.png?tr=w-390,h-230",
+        "src": "https://ik.imagekit.io/fwgjmnvnl/VideoPlayer%20-%20MP4/Sailboats.mp4",
+        "alt": "Sailboats",
+        "kicker": "⛵ Lake Geneva",
+        "theme": "red",
+        "text": "Nestled between the Alps, Lake Geneva’s shimmering waters and scenic mountain views make it a perfect retreat for sailing and relaxation."
+    },
+    {
+        "time": "00:05",
+        "img": "https://ik.imagekit.io/fwgjmnvnl/VideoPlayer%20-IMG/SunFlower.png?tr=w-390,h-230",
+        "src": "https://ik.imagekit.io/fwgjmnvnl/VideoPlayer%20-%20MP4/SunFlowers.mp4",
+        "alt": "SunFlower",
+        "kicker": "🌻 Sunflower Fields",
+        "theme": "orange",
+        "text": "Stretching endlessly under the sun, vibrant sunflower fields in France, Spain, and Italy create breathtaking landscapes of golden beauty."
+    },
+    {
+        "time": "00:33",
+        "img": "https://ik.imagekit.io/fwgjmnvnl/VideoPlayer%20-IMG/Waves.png?tr=w-390,h-230",
+        "src": "https://ik.imagekit.io/fwgjmnvnl/VideoPlayer%20-%20MP4/Waves.mp4",
+        "alt": "Waves",
+        "kicker": "🌊 Australian Coast",
+        "theme": "blue",
+        "text": "A paradise of golden beaches, turquoise waters, and rugged cliffs, the Australian coast is a dream for surfers, divers, and ocean lovers."
+    }
+]

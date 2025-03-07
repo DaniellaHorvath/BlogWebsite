@@ -1,0 +1,118 @@
+/* ************************* */
+/* Hero section */
+/* ************************* */
+.section-about-hero {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    max-width: auto;
+    height: 50rem;
+    overflow: hidden;
+}
+
+.about-hero {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+
+.hero-background {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: absolute;
+    filter: blur(6px);
+    z-index: -1;
+}
+
+.about-hero-textbox {
+    display: flex;
+    flex-direction: column;
+    text-align: justify;
+    color: white;
+    padding: 20px;
+    border-radius: 8px;
+    max-width: 130rem;
+    gap: 4rem;
+    
+}
+
+.about-heading-primary {
+    font-size: 4rem;
+    line-height: 1.4;
+    color: #ffff;
+    align-items: center;
+    text-align: center;
+}
+
+.about-hero-description {
+    font-size: 1.4rem;
+    text-align: center;
+    font-weight: 600;
+    line-height: 1.6;
+    color: #ffff;
+    z-index: 1;
+    
+}
+
+
+.about-section-img {
+    display: block;
+    width: 25rem;
+    height: 25rem;
+    object-fit: cover;
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 30px 60px -12px, rgba(0, 0, 0, 0.3) 0px 18px 36px -18px;
+}
+
+.sub-section {
+    display: flex;
+    flex-direction: column;
+    text-align: justify;
+    gap: 1rem;
+    padding: 2rem 0;
+}
+
+.about-article {
+    font-size: 1.4rem;
+    font-weight: 300;
+    color: #1B263B;
+    line-height: 1.6;
+}
+
+/* p {
+    font-size: 1.4rem;
+    font-weight: 300;
+    color: #1B263B;
+    line-height: 1.6;
+} */
+
+.about-section-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 4rem;
+    /* display: grid;
+    grid-template-columns: 1fr 1.5fr; */
+}
+
+.about-section-art-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    text-align: justify;
+    gap: 4rem;
+}
+
+.list-container {
+    padding: 0 0 0 2rem;
+}
+
+.sub-section-list {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #1B263B;
+    line-height: 1.6;
+}
