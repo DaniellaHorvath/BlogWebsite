@@ -79,10 +79,26 @@ h1 {
     color: #219EE7;
 }
 
-.arrow-container {
+.btn-container {
     display: flex;
+    flex-direction: row;
     justify-content: space-between;
 }
+
+.btn-left, .btn-right {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    border: none;
+    background: #fff;
+    padding: 0.5rem;
+}
+
+.btn-left:hover, .btn-right:hover {
+    color: #E72196;
+}
+
 
 .left-arrow {
     display: flex;

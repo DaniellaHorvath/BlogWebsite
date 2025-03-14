@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Article</title>
+    <title>Article-2</title>
 
     <meta name="description" content="Explore the beauty of nature with NatureSphere! Discover breathtaking landscapes, hidden wonders, and captivating 
     stories while immersing yourself in stunning visuals. Join our journey to connect with nature and stay inspired. ">
@@ -14,6 +14,7 @@
 
     <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
     <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+    <script src="/js/article.js" defer></script>
 </head>
 <body>
     <main>
@@ -28,7 +29,7 @@
                         <li><a class="main-nav-link" href="/blogpage/index.html">Blog</a></li>
                         <li><a class="main-nav-link" href="/videogallery/index.html">Video Gallery</a></li>
                         <li><a class="main-nav-link" href="/about/index.html">About</a></li>
-                        <li><a class="main-nav-link nav-sign-up" href="/index.html">Sign up</a></li>
+                        <li><a class="main-nav-link nav-sign-up" href="/#sign-up">Sign up</a></li>
                     </ul>
                 </nav>
         </header>
@@ -142,14 +143,18 @@
                 for an experience like no other!</p>
             </div>
 
-            <div class="arrow-container">
-              <div class="left-arrow">
-                <ion-icon class="art-icon" name="arrow-back-outline"></ion-icon>
-                <h2>Prev.</h2>
+            <div class="btn-container">
+              <div class="btn-left-container">
+                <button id="prev-btn" class="btn-left">
+                  <ion-icon class="art-icon" name="arrow-back-outline"></ion-icon>
+                  <h1>Prev.</h1>
+                </button>
               </div>
-              <div class="right-arrow">
-                <h2>Next</h2>
-                <ion-icon class="art-icon" name="arrow-forward-outline"></ion-icon>
+              <div class="btn-right-container">
+                <button id="next-btn" class="btn-right">
+                  <h1>Next</h1>
+                  <ion-icon class="art-icon" name="arrow-forward-outline"></ion-icon>
+                </button>
               </div>
             </div>
 
@@ -281,7 +286,7 @@
                       <a class="footer-link visited" href="/about/">About</a>
                   </li>
                   <li>
-                      <a class="footer-link visited" href="#">Sign up</a>
+                      <a class="footer-link visited" href="/#sign-up">Sign up</a>
                   </li>
               </ul>
           </div>

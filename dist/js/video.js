@@ -33,7 +33,7 @@ function activeItem(el) {
 
 function headContent({src, kicker, text, theme}) {
   const content = document.querySelector('.head-content').innerHTML = `
-                          <div class="player-container">
+                          <div class="player-container" id="player">
                             <button class="read-btn" onclick="onClickRead()">Read Article</button>
                             <video autoplay class="player-img" controls>
                               <source class="main-video" src="${src}" type="video/mp4">
@@ -61,17 +61,18 @@ function containerItems(time, src, img, alt, kicker, text, color) {
                             id="slider-items">
                         <div class="video-container">
                         <div class="carousel-img-container">
+                        <a href="#player">
                             <span class="video-length">${time}</span>
                             <span class="auto-play">
                                 <em>&#9658; Now Playing</em>
                             </span>
                             <img src="${img}" class="carousel-img" alt="${alt}" />
-                            
+                           </a>
                         </div>
                         <div class="article-container">
                             <p class="sub-article">
                               <span class="kicker-opt1">${kicker}</span>
-                              <span class="kicker-text">${text}</span>
+                              <span class="kicker-text kicker-art">${text}</span>
                             </p>
                         </div> 
                         </div>    

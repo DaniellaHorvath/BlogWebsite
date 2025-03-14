@@ -18,7 +18,7 @@
 .player-container .player-img {
     display: block;
     width: 100%;
-    height: 45rem;
+    height: 55rem;
     object-fit: cover;
 }
 
@@ -49,8 +49,8 @@
 }
 
 .head-article {
-    font-size: 1.4rem;
-    line-height: 1.8rem;
+    font-size: 1.6rem;
+    line-height: 2rem;
     font-weight: 500;
     text-align: justify;
     color: #1B263B;
@@ -58,7 +58,6 @@
 
 .kicker-text {
     font-weight: 600;
-    line-height: 1.4;
     color: #1B263B;
 }
 
@@ -80,6 +79,7 @@
     border-radius: 0.5rem;
     box-shadow: rgba(50, 50, 93, 0.25) 0px 30px 60px -12px, rgba(0, 0, 0, 0.3) 0px 18px 36px -18px;
 }
+
 
 .carousel-items {
     position: relative;
@@ -109,7 +109,7 @@
     display: none;
     height: 100%;
     width: 100%;
-    font-size: 1.1rem;
+    font-size: 1.2rem;
     color: #fff;
     font-style: normal;
     background: rgba(30, 32, 30, 0.473);
@@ -135,6 +135,7 @@
 }
 
 .carousel-img {
+    display: block;
     width: 100%;
     height: 14rem;
     border-top-left-radius: 0.5rem;
@@ -148,6 +149,11 @@
     text-align: justify;
     padding: 0 1rem 1rem 1rem;
 
+}
+
+.kicker-art{
+    font-weight: 300;
+    color: #1B263B;
 }
 
 /* ************************* */

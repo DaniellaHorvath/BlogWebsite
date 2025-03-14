@@ -1,7 +1,7 @@
   [
     {
         "time": "00:12",
-        "img": "https://ik.imagekit.io/fwgjmnvnl/VideoPlayer%20-IMG/Fuji.png?tr=w-390,h-230",
+        "img": "https://ik.imagekit.io/fwgjmnvnl/VideoPlayer%20-IMG/Fuji.png?tr=w-490,h-230",
         "src": "https://ik.imagekit.io/fwgjmnvnl/VideoPlayer%20-%20MP4/Fuji.mp4",
         "alt": "Fuji",
         "kicker": "🏔️ Exploring Japan",
@@ -10,7 +10,7 @@
     },
     {
         "time": "00:15",
-        "img": "https://ik.imagekit.io/fwgjmnvnl/VideoPlayer%20-IMG/JellyFish.png?tr=w-390,h-230",
+        "img": "https://ik.imagekit.io/fwgjmnvnl/VideoPlayer%20-IMG/JellyFish.png?tr=w-490,h-230",
         "src": "https://ik.imagekit.io/fwgjmnvnl/VideoPlayer%20-%20MP4/Jellyfish.mp4",
         "alt": "Jellyfish",
         "kicker": "🪼 Jellyfish Ballet",
@@ -19,7 +19,7 @@
     },
     {
         "time": "00:06",
-        "img": "https://ik.imagekit.io/fwgjmnvnl/VideoPlayer%20-IMG/NiagaraFall.png?tr=w-390,h-230",
+        "img": "https://ik.imagekit.io/fwgjmnvnl/VideoPlayer%20-IMG/NiagaraFall.png?tr=w-490,h-230",
         "src": "https://ik.imagekit.io/fwgjmnvnl/VideoPlayer%20-%20MP4/NiagaraFall.mp4?updatedAt=1740756072904",
         "alt": "Niagara",
         "kicker": "🌊 Niagara Falls",
@@ -28,7 +28,7 @@
     },
     {
         "time": "00:29",
-        "img": "https://ik.imagekit.io/fwgjmnvnl/VideoPlayer%20-IMG/Sailboats.png?tr=w-390,h-230",
+        "img": "https://ik.imagekit.io/fwgjmnvnl/VideoPlayer%20-IMG/Sailboats.png?tr=w-490,h-230",
         "src": "https://ik.imagekit.io/fwgjmnvnl/VideoPlayer%20-%20MP4/Sailboats.mp4",
         "alt": "Sailboats",
         "kicker": "⛵ Lake Geneva",
@@ -37,7 +37,7 @@
     },
     {
         "time": "00:05",
-        "img": "https://ik.imagekit.io/fwgjmnvnl/VideoPlayer%20-IMG/SunFlower.png?tr=w-390,h-230",
+        "img": "https://ik.imagekit.io/fwgjmnvnl/VideoPlayer%20-IMG/SunFlower.png?tr=w-490,h-230",
         "src": "https://ik.imagekit.io/fwgjmnvnl/VideoPlayer%20-%20MP4/SunFlowers.mp4",
         "alt": "SunFlower",
         "kicker": "🌻 Sunflower Fields",
@@ -46,7 +46,7 @@
     },
     {
         "time": "00:33",
-        "img": "https://ik.imagekit.io/fwgjmnvnl/VideoPlayer%20-IMG/Waves.png?tr=w-390,h-230",
+        "img": "https://ik.imagekit.io/fwgjmnvnl/VideoPlayer%20-IMG/Waves.png?tr=w-490,h-230",
         "src": "https://ik.imagekit.io/fwgjmnvnl/VideoPlayer%20-%20MP4/Waves.mp4",
         "alt": "Waves",
         "kicker": "🌊 Australian Coast",
