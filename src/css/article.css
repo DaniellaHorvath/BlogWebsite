@@ -1,0 +1,105 @@
+.art-header {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    padding: 1.2rem 2rem ;
+ }
+ 
+ .art-section {
+     font-family: 1.2rem;
+     color: #1B263B;
+ }
+ 
+ .art-date {
+     font-size: 1rem;
+     color: #1B263B;
+     font-weight: 500;
+     padding: 0.5rem;
+ }
+ 
+ .art-icon {
+     font-size: 2rem;
+ }
+ 
+ h1 {
+     font-size: 2rem;
+     color: #1B263B;
+ }
+ 
+ .sub-art {
+     font-size: 1.4rem;
+     font-weight: 300;
+     color: #1B263B;
+     line-height: 1.6;
+ }
+ 
+ .blog-art-image {
+     display: block;
+     width: 100%;
+     height: 45rem;
+     object-fit: cover;
+     box-shadow: rgba(50, 50, 93, 0.25) 0px 30px 60px -12px, rgba(0, 0, 0, 0.3) 0px 18px 36px -18px;
+ }
+ 
+ .sub-section {
+     display: flex;
+     flex-direction: column;
+     text-align: justify;
+     gap: 1rem;
+     padding: 2rem 0;
+ }
+ 
+ .sub-art-img-container {
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     padding: 2rem 0;
+ }
+ 
+ .sub-art-img {
+     width: 80%;
+     height: 35rem;
+     object-fit: cover;
+     overflow: hidden;
+     box-shadow: rgba(50, 50, 93, 0.25) 0px 30px 60px -12px, rgba(0, 0, 0, 0.3) 0px 18px 36px -18px;
+ }
+ 
+ .list-container {
+     padding: 0 0 0 2rem;
+ }
+ 
+ .sub-section-list {
+     font-size: 1.2rem;
+     color: #1B263B;
+     line-height: 1.6;
+ }
+ 
+ .list-link {
+     text-decoration: underline;
+     color: #219EE7;
+ }
+ 
+ .arrow-container {
+     display: flex;
+     justify-content: space-between;
+ }
+ 
+ .left-arrow {
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     gap: 1rem;
+ }
+ 
+ .right-arrow {
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     gap: 1rem;
+ }
+ 
+ .art-section-container {
+     padding: 4rem 0;
+ }
+ 
+ 

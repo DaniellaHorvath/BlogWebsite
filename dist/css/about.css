@@ -116,3 +116,10 @@
     color: #1B263B;
     line-height: 1.6;
 }
+
+.footer {
+    /* padding: 12.8rem 0; */
+    padding: 3rem 0;
+    background-image: linear-gradient(to right, #38A6BE, #5bce38);
+    color: #ffff;
+}
