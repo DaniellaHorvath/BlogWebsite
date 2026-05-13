@@ -212,5 +212,30 @@
             </div>
         </div>
     </footer>
+
+    <script>
+        
+        // Sticky navigation functionality
+        const header = document.querySelector('.header');
+        const heroSection = document.querySelector('.section-about-hero');
+        
+        const stickyNav = function(entries) {
+            const [entry] = entries;
+            
+            if (!entry.isIntersecting) {
+                header.classList.add('sticky');
+            } else {
+                header.classList.remove('sticky');
+            }
+        };
+        
+        const headerObserver = new IntersectionObserver(stickyNav, {
+            root: null,
+            threshold: 0,
+            rootMargin: '-80px'
+        });
+        
+        headerObserver.observe(heroSection);
+    </script>
 </body>
 </html>

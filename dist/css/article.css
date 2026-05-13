@@ -21,6 +21,11 @@
     font-size: 2rem;
 }
 
+.art-icon:hover {
+    color: #E72196;
+    transition: all 0.2s;
+}
+
 h1 {
     font-size: 2rem;
     color: #1B263B;

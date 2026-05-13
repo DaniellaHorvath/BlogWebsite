@@ -29,6 +29,12 @@ function activeItem(el) {
     <span class="kicker-text">${newKickerText}</span>
     `
     playerImage.src = el.dataset.video;
+
+    // Scroll back to the main player
+    const playerContainer = document.querySelector('.player-container');
+    if (playerContainer) {
+        playerContainer.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
 }
 
 function headContent({src, kicker, text, theme}) {

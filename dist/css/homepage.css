@@ -58,9 +58,12 @@ body {
     background-color: #ffff;
 
     /* sticky nav */
-    /* height: 9.6rem; */
     padding: 0.5rem 1rem 0.5rem 1rem;
-    position: relative;
+    position: sticky;
+    top: 0;
+    z-index: 999;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease-in-out;
 }
 
 a {
@@ -82,7 +85,7 @@ a {
 }
 
 .logo {
-    height: 4rem;
+    height: 3.25rem;
 }
 
 .main-nav-list {
@@ -138,10 +141,21 @@ a {
     overflow: hidden;
 }
 
-.hero-img {
+.hero-text-box {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    color: white;
+    padding: 20px;
+    border-radius: 8px;
+    max-width: 130rem;
+    gap: 3rem;
+}
+
+/* .hero-img {
     height: 45rem;
     
-}
+} */
 
 .hero {
     display: flex;
@@ -165,7 +179,7 @@ a {
 .heading-primary {
     font-size: 4rem;
     line-height: 1.05;
-    margin-bottom: 3.2rem;
+    margin-bottom: 2.5rem;
     color: #fff;
 }
 
